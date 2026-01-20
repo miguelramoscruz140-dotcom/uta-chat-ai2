@@ -1,0 +1,7 @@
+{
+  "name": "Uta Chat: New Genesis",
+  "description": "A cute and affectionate chat application with Uta from One Piece, featuring real-time AI responses, chat history, and a beautiful musical-themed UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
